@@ -1,10 +1,12 @@
- <div align="center">
+<div align="center">
 
-# ANUSHKA WAGHMODE
+# Anushka Waghmode
 
-### Aspiring Software Development Engineer
+**Aspiring Software Development Engineer**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=FF3333&center=true&vCenter=true&width=650&lines=Building+solutions+with+Java;Learning+Spring+Boot+%26+Backend+Development;Practicing+Data+Structures+%26+Algorithms;Turning+ideas+into+working+projects)](https://git.io/typing-svg)
+Computer Science Engineering · Java · Backend Development · Problem Solving
+
+<br>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF3333?style=for-the-badge&logo=vercel&logoColor=white)](https://anushkawaghmode.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-181818?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anushka-waghmode/)
@@ -15,17 +17,17 @@
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
-- 🎓 Pursuing B.E. in Computer Science Engineering (IoT & Cybersecurity).
-- 💻 Aspiring Software Development Engineer.
-- ☕ Interested in Java, backend development and problem-solving.
-- 🌱 Currently learning **Spring Boot** and strengthening my DSA skills.
-- 🚀 Exploring technologies and building software solutions.
+- Pursuing B.E. in Computer Science Engineering (IoT & Cybersecurity).
+- Aspiring Software Development Engineer.
+- Interested in Java, backend development and problem-solving.
+- Currently learning **Spring Boot** and strengthening my DSA skills.
+- Exploring technologies and building software solutions.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -56,7 +58,7 @@
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <div align="center">
 
@@ -66,7 +68,7 @@
 
 ---
 
-## 🎓 Education
+## Education
 
 **B.E. — Computer Science Engineering**
 
@@ -76,7 +78,7 @@ Specialization: Internet of Things & Cybersecurity (including Blockchain Technol
 
 <div align="center">
 
-### Let's Connect!
+### Let's Connect
 
 ![Profile Views](https://komarev.com/ghpvc/?username=AnushkaWaghmode&color=FF3333&style=for-the-badge)
 
